@@ -1,0 +1,19 @@
+# CubeMX 生成的 HAL 库，体积大，可由 .ioc 重建
+Drivers/
+
+# Keil 构建输出
+MDK-ARM/w3_uart/
+MDK-ARM/RTE/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.htm
+*.lnp
+*.dep
+*.bak
+*.sct
+MDK-ARM/*.uvguix.*
